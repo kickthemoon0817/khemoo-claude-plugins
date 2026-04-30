@@ -1,0 +1,49 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "khemoo",
+  "description": "Khemoo's Claude Code plugins — 3D simulation, version control workflows, and DCC tooling",
+  "owner": {
+    "name": "khemoo",
+    "url": "https://github.com/kickthemoon0817"
+  },
+  "plugins": [
+    {
+      "name": "simul",
+      "description": "3D simulation and DCC skills + MCP server for Isaac Sim, Unreal Engine, Blender, and USD. Auto-configures Unreal Remote Control, launches the editor headless, and exposes scene/physics/material/script tools through Claude Code.",
+      "category": "simulation",
+      "source": {
+        "source": "github",
+        "repo": "kickthemoon0817/simul"
+      },
+      "homepage": "https://github.com/kickthemoon0817/simul",
+      "keywords": [
+        "simulation",
+        "isaac-sim",
+        "unreal-engine",
+        "blender",
+        "usd",
+        "robotics",
+        "3d",
+        "mcp"
+      ]
+    },
+    {
+      "name": "khemoo-skills",
+      "description": "Version control pipeline skill (khemoo-vc): micro-unit commits, multi-role subagent PR review, and semver releases / tags.",
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "kickthemoon0817/khemoo-skills"
+      },
+      "homepage": "https://github.com/kickthemoon0817/khemoo-skills",
+      "keywords": [
+        "version-control",
+        "commits",
+        "pull-requests",
+        "code-review",
+        "releases",
+        "semver"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "khemoo",
-  "description": "Khemoo's Claude Code plugins — 3D simulation, version control workflows, and DCC tooling",
+  "description": "Khemoo's Claude Code plugin marketplace — a curated set of skills, commands, and MCP integrations across development, simulation, and general tooling workflows.",
   "owner": {
     "name": "khemoo",
     "url": "https://github.com/kickthemoon0817"
